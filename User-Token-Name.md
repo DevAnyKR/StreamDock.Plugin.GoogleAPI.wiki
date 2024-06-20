@@ -1,0 +1,6 @@
+# Property Inspector
+## User Token Name
+- `User Token Name` 항목의 값이 이전에 인증한 값과 다르면 새 계정을 연결할 수 있습니다.
+- 값 이름은 모든 키에 공유됩니다. 기본값인 `user`로 지정한 토큰 이름에 계정을 연결 후, 다른 버튼의 토큰 이름이 `user`이면 동일한 계정으로 연결됩니다.
+- 입력 문자를 검사하는 기능이 없으므로 [명명 규칙](https://learn.microsoft.com/ko-kr/windows/win32/fileio/naming-a-file?redirectedfrom=MSDN#file-and-directory-names)에 맞게 입력해야 합니다.
+- 값을 입력 후 `Enter` 키를 눌러야 적용됩니다.
