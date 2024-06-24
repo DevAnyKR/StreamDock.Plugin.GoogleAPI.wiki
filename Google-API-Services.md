@@ -1,7 +1,7 @@
 ## AdSense
 - Payments: unpaid
 - Reports: Total value
-- Dimentions: 🚫 not yet...
+- Dimentions: XY Graph
 - Click : refresh
 
 ## Google Calendar
