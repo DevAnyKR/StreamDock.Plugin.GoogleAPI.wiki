@@ -1,0 +1,1 @@
+![AdSenseManagement](https://github.com/DevAnyKR/StreamDock.Plugin.GoogleAPI/assets/110871727/91a70227-4546-4bdf-af06-e030d7a70e6f)
